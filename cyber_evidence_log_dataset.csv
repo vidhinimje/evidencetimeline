@@ -1,0 +1,121 @@
+timestamp,event,type
+2026-03-01 09:02:07,USB device connected,Hardware
+2026-03-01 09:10:35,Unauthorized file access,Data Access
+2026-03-01 09:12:39,File downloaded,Data Access
+2026-03-01 09:30:40,USB device connected,Hardware
+2026-03-01 09:34:41,Failed login attempt,Authentication
+2026-03-01 09:40:02,Privilege escalation detected,Security
+2026-03-01 09:40:24,Security patch installed,System
+2026-03-01 09:41:24,Privilege escalation detected,Security
+2026-03-01 09:44:18,Unauthorized file access,Data Access
+2026-03-01 09:44:36,System reboot,System
+2026-03-01 09:49:18,Unauthorized file access,Data Access
+2026-03-01 09:51:20,Malware signature detected,Security
+2026-03-01 09:55:22,User login attempt,Authentication
+2026-03-01 09:57:24,Administrator login,System
+2026-03-01 10:01:52,Unauthorized file access,Data Access
+2026-03-01 10:06:14,Suspicious IP connection,Network
+2026-03-01 10:13:49,Unauthorized file access,Data Access
+2026-03-01 10:16:06,File downloaded,Data Access
+2026-03-01 10:19:29,Unauthorized file access,Data Access
+2026-03-01 10:19:57,External data upload detected,Data Transfer
+2026-03-01 10:21:38,File downloaded,Data Access
+2026-03-01 10:24:36,Firewall alert,Network
+2026-03-01 10:36:17,Antivirus scan started,Security
+2026-03-01 10:40:03,System reboot,System
+2026-03-01 10:43:54,Malware signature detected,Security
+2026-03-01 10:48:48,Privilege escalation detected,Security
+2026-03-01 10:50:26,User login attempt,Authentication
+2026-03-01 10:50:50,USB device connected,Hardware
+2026-03-01 10:59:25,Unauthorized file access,Data Access
+2026-03-01 11:03:00,File downloaded,Data Access
+2026-03-01 11:03:58,Antivirus scan started,Security
+2026-03-01 11:19:03,Unauthorized file access,Data Access
+2026-03-01 11:23:56,USB device connected,Hardware
+2026-03-01 11:25:01,External data upload detected,Data Transfer
+2026-03-01 11:31:15,Malware signature detected,Security
+2026-03-01 11:32:29,File downloaded,Data Access
+2026-03-01 11:39:26,Malware signature detected,Security
+2026-03-01 11:43:41,Security patch installed,System
+2026-03-01 11:44:29,Privilege escalation detected,Security
+2026-03-01 11:48:32,File downloaded,Data Access
+2026-03-01 11:49:24,Account locked,Authentication
+2026-03-01 11:53:44,File downloaded,Data Access
+2026-03-01 11:59:34,Antivirus scan started,Security
+2026-03-01 12:05:54,File downloaded,Data Access
+2026-03-01 12:07:22,User login attempt,Authentication
+2026-03-01 12:10:20,Unauthorized file access,Data Access
+2026-03-01 12:19:33,Antivirus scan started,Security
+2026-03-01 12:19:37,Antivirus scan started,Security
+2026-03-01 12:20:04,Malware signature detected,Security
+2026-03-01 12:20:08,Security patch installed,System
+2026-03-01 12:27:56,Malware signature detected,Security
+2026-03-01 12:36:14,System reboot,System
+2026-03-01 12:57:17,Administrator login,System
+2026-03-01 13:03:01,Malware signature detected,Security
+2026-03-01 13:36:14,Administrator login,System
+2026-03-01 13:42:50,Antivirus scan started,Security
+2026-03-01 13:43:43,Administrator login,System
+2026-03-01 14:18:55,Security patch installed,System
+2026-03-01 14:21:44,File downloaded,Data Access
+2026-03-01 14:42:27,Malware signature detected,Security
+2026-03-01 14:45:29,Privilege escalation detected,Security
+2026-03-01 14:48:47,Security patch installed,System
+2026-03-01 14:50:01,Unauthorized file access,Data Access
+2026-03-01 15:01:30,Firewall alert,Network
+2026-03-01 15:03:09,Account locked,Authentication
+2026-03-01 15:04:11,Unauthorized file access,Data Access
+2026-03-01 15:07:14,Firewall alert,Network
+2026-03-01 15:10:53,Antivirus scan started,Security
+2026-03-01 15:13:47,Failed login attempt,Authentication
+2026-03-01 15:15:37,Firewall alert,Network
+2026-03-01 15:17:09,Account locked,Authentication
+2026-03-01 15:18:11,External data upload detected,Data Transfer
+2026-03-01 15:19:45,Administrator login,System
+2026-03-01 15:26:01,Privilege escalation detected,Security
+2026-03-01 15:26:08,External data upload detected,Data Transfer
+2026-03-01 15:32:26,Unauthorized file access,Data Access
+2026-03-01 15:48:35,Antivirus scan started,Security
+2026-03-01 15:49:02,Antivirus scan started,Security
+2026-03-01 15:52:18,Unauthorized file access,Data Access
+2026-03-01 15:54:24,Malware signature detected,Security
+2026-03-01 16:00:21,Antivirus scan started,Security
+2026-03-01 16:01:37,File downloaded,Data Access
+2026-03-01 16:04:43,Failed login attempt,Authentication
+2026-03-01 16:07:39,System reboot,System
+2026-03-01 16:16:24,Antivirus scan started,Security
+2026-03-01 16:18:44,System reboot,System
+2026-03-01 16:22:01,Privilege escalation detected,Security
+2026-03-01 16:22:48,Antivirus scan started,Security
+2026-03-01 16:26:00,External data upload detected,Data Transfer
+2026-03-01 16:27:17,Unauthorized file access,Data Access
+2026-03-01 16:35:42,Failed login attempt,Authentication
+2026-03-01 16:36:53,Security patch installed,System
+2026-03-01 16:46:48,File downloaded,Data Access
+2026-03-01 16:48:54,System reboot,System
+2026-03-01 16:57:27,Firewall alert,Network
+2026-03-01 16:59:35,Failed login attempt,Authentication
+2026-03-01 17:02:56,Failed login attempt,Authentication
+2026-03-01 17:14:29,Failed login attempt,Authentication
+2026-03-01 17:16:50,Account locked,Authentication
+2026-03-01 17:18:09,User login attempt,Authentication
+2026-03-01 17:21:10,System reboot,System
+2026-03-01 17:21:51,Unauthorized file access,Data Access
+2026-03-01 17:27:56,Antivirus scan started,Security
+2026-03-01 17:45:58,Malware signature detected,Security
+2026-03-01 17:54:40,Malware signature detected,Security
+2026-03-01 18:00:43,System reboot,System
+2026-03-01 18:01:51,Security patch installed,System
+2026-03-01 18:07:26,Privilege escalation detected,Security
+2026-03-01 18:08:27,Security patch installed,System
+2026-03-01 18:08:27,File downloaded,Data Access
+2026-03-01 18:18:22,Unauthorized file access,Data Access
+2026-03-01 18:19:14,Unauthorized file access,Data Access
+2026-03-01 18:30:56,Malware signature detected,Security
+2026-03-01 18:41:30,External data upload detected,Data Transfer
+2026-03-01 18:44:36,Failed login attempt,Authentication
+2026-03-01 18:47:37,Security patch installed,System
+2026-03-01 18:49:43,Suspicious IP connection,Network
+2026-03-01 18:54:47,Privilege escalation detected,Security
+2026-03-01 18:56:17,Antivirus scan started,Security
+2026-03-01 18:58:26,External data upload detected,Data Transfer
